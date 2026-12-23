@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACE PRODUCTION | Cinematic Experiences</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="App.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top ace-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="Appindex.html">
+                ACE <span>PRODUCTION</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Appindex.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contact.html">Contact</a>
+                    </li>
+
+                    <!-- GUEST CONTROLS -->
+                    <li class="nav-item ms-lg-3" data-auth-guest>
+                        <a class="btn btn-outline-light" href="Applogin.html">Login</a>
+                    </li>
+                    <li class="nav-item ms-lg-2" data-auth-guest>
+                        <a class="btn btn-light text-dark" href="Appsignup.html">Register</a>
+                    </li>
+
+                    <!-- LOGGED-IN CONTROLS -->
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <span class="user-pill">Hi, <strong data-auth-username>User</strong></span>
+                    </li>
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <a class="btn btn-outline-light" href="Dashboard.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-light text-dark" href="booking.html">Book Now</a>
+                    </li>
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <button type="button" class="btn btn-outline-danger" data-logout>Logout</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+        <div class="container hero-content">
+            <p class="hero-subtitle">
+                FILM · COMMERCIAL · CINEMATOGRAPHY
+            </p>
+
+            <h1>
+                WE CAPTURE.<br>
+                WE CREATE.<br>
+                <span>WE DELIVER.</span>
+            </h1>
+
+            <p class="hero-description">
+                Transforming moments into cinematic experiences
+                through creativity, technology and storytelling.
+            </p>
+
+            <div class="d-flex justify-content-center flex-wrap gap-3">
+                <a href="Services.html" class="btn btn-light btn-lg">
+                    Explore Our Services
+                </a>
+                <a href="booking.html" class="btn btn-outline-light btn-lg">
+                    Book a Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section class="container section" id="services">
+        <div class="section-heading">
+            <p class="section-label">OUR SERVICES</p>
+            <h2>
+                Creative production.<br>
+                Professional execution.
+            </h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="service-card">
+                    <img src="assets/images/service-editing.jpg" alt="Video editing and color grading suite"
+                        class="card-thumb">
+                    <h3>Editing Only</h3>
+                    <p>
+                        Professional video editing,
+                        color grading, audio synchronization
+                        and cinematic post-production.
+                    </p>
+                    <h4>Starting ₹2,999</h4>
+                    <a href="Services.html?service=editing" class="btn btn-outline-light">
+                        Explore Packages
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <img src="assets/images/service-shooting.jpg" alt="Cinematographer operating cinema camera"
+                        class="card-thumb">
+                    <h3>Shooting Only</h3>
+                    <p>
+                        Professional cinematography,
+                        camera operation, event production
+                        and commercial shooting.
+                    </p>
+                    <h4>Starting ₹7,999</h4>
+                    <a href="Services.html?service=shooting" class="btn btn-outline-light">
+                        Explore Packages
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <img src="assets/images/service-combined.jpg" alt="Full film production crew on studio set"
+                        class="card-thumb">
+                    <h3>Shooting + Editing</h3>
+                    <p>
+                        Complete production services
+                        from planning and shooting
+                        to final cinematic delivery.
+                    </p>
+                    <h4>Starting ₹12,999</h4>
+                    <a href="Services.html?service=full" class="btn btn-outline-light">
+                        Explore Packages
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <p class="section-label">ABOUT ACE PRODUCTION</p>
+                    <h2>Every frame tells a story.</h2>
+                    <p>
+                        ACE PRODUCTION Pvt. Ltd. is a cinematic,
+                        commercial and creative production company
+                        focused on transforming ideas into
+                        powerful visual experiences.
+                    </p>
+                    <p>
+                        From shooting and cinematography
+                        to editing and post-production,
+                        we provide creative production services
+                        tailored to the requirements
+                        of every client.
+                    </p>
+
+                    <div class="about-box mt-4">
+                        <h3>OUR CREATIVE PROCESS</h3>
+                        <p>01 — Concept & Storyboarding</p>
+                        <p>02 — Pre-Production Planning</p>
+                        <p>03 — On-Set Production</p>
+                        <p>04 — Post-Production & Grading</p>
+                        <p>05 — Final 4K Delivery</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="assets/images/about-studio.jpg" alt="Director and cinematographer reviewing footage"
+                        class="about-studio-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="container section" id="portfolio">
+        <div class="section-heading">
+            <p class="section-label">PORTFOLIO</p>
+            <h2>Visual stories.</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="portfolio-card">
+                    <img src="assets/images/service-shooting.jpg" alt="Commercial Films" class="card-thumb">
+                    <h3>Commercial Films</h3>
+                    <p>Brand storytelling, product launches, and high-impact advertising campaigns.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="portfolio-card">
+                    <img src="assets/images/service-combined.jpg" alt="Cinematic Events" class="card-thumb">
+                    <h3>Cinematic Events</h3>
+                    <p>Multi-camera live coverage, documentary highlights, and unforgettable experiences.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="portfolio-card">
+                    <img src="assets/images/service-editing.jpg" alt="Creative Post-Production" class="card-thumb">
+                    <h3>Creative Projects</h3>
+                    <p>Color grading, sound design, motion graphics, and narrative visual storytelling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2>Let's create something extraordinary.</h2>
+            <a href="Services.html" class="btn btn-light btn-lg mt-4">
+                Choose Your Package
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h4>ACE PRODUCTION</h4>
+                    <p>We Capture. We Create. We Deliver.</p>
+                </div>
+
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+                    <a href="Services.html">Services</a>
+                    <a href="booking.html">Book Now</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="Applogin.html" data-auth-guest>Login</a>
+                    <a href="Dashboard.html" class="d-none" data-auth-user>Dashboard</a>
+                </div>
+            </div>
+
+            <hr class="border-secondary">
+
+            <p class="text-center mb-0">
+                © 2026 ACE PRODUCTION Pvt. Ltd.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Api.js"></script>
+    <script src="AppAuth.js"></script>
+    <script src="Appmain.JS"></script>
+</body>
+
+</html>

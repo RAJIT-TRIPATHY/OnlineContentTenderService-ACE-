@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Services | ACE PRODUCTION</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="App.css">
+    <link rel="stylesheet" href="Services.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark ace-navbar sticky-top">
+        <div class="container">
+            <a href="Appindex.html" class="navbar-brand">
+                ACE <span>PRODUCTION</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="Appindex.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+
+                    <li class="nav-item ms-lg-2" data-auth-guest>
+                        <a class="btn btn-outline-light" href="Applogin.html">Login</a>
+                    </li>
+                    <li class="nav-item ms-lg-2" data-auth-guest>
+                        <a class="btn btn-light text-dark" href="Appsignup.html">Register</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <span class="user-pill">Hi, <strong data-auth-username>User</strong></span>
+                    </li>
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <a class="btn btn-outline-light" href="Dashboard.html">Dashboard</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a href="booking.html" class="btn btn-light text-dark">Book Service</a>
+                    </li>
+                    <li class="nav-item ms-lg-2 d-none" data-auth-user>
+                        <button type="button" class="btn btn-outline-danger" data-logout>Logout</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SERVICES SECTION -->
+    <section class="container section">
+
+        <div class="section-heading">
+            <p class="section-label">OUR SERVICES</p>
+            <h1>Creative services &amp; packages.</h1>
+            <p class="text-secondary">
+                Explore our production services, select your package tier, and book your project.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- SERVICE 01: EDITING ONLY -->
+            <div class="col-lg-4">
+                <div class="service-card" id="editingCard">
+                    <img src="assets/images/service-editing.jpg" alt="Editing Only Suite" class="service-image">
+
+                    <span class="service-number">SERVICE 01</span>
+                    <h2>Editing Only</h2>
+
+                    <p>
+                        Professional post-production services for clients who already
+                        possess raw footage.
+                    </p>
+
+                    <ul>
+                        <li>Video Editing &amp; Color Grading</li>
+                        <li>Audio Synchronization</li>
+                        <li>Motion Graphics &amp; Reels</li>
+                    </ul>
+
+                    <label for="editingPackage">Select Package</label>
+                    <select id="editingPackage" class="package-select">
+                        <option value="">Choose a package</option>
+                    </select>
+
+                    <h3 id="editingPrice">₹2,999</h3>
+
+                    <ul id="editingFeatures" class="package-features"></ul>
+
+                    <div id="editingError" class="alert alert-danger py-2 small d-none"></div>
+
+                    <button type="button" class="btn select-service-btn" id="editingSelectBtn">
+                        BOOK EDITING
+                    </button>
+                </div>
+            </div>
+
+            <!-- SERVICE 02: SHOOTING ONLY -->
+            <div class="col-lg-4">
+                <div class="service-card" id="shootingCard">
+                    <img src="assets/images/service-shooting.jpg" alt="Shooting Only Cinematography"
+                        class="service-image">
+
+                    <span class="service-number">SERVICE 02</span>
+                    <h2>Shooting Only</h2>
+
+                    <p>
+                        Professional production and cinematography services
+                        for your commercial and event projects.
+                    </p>
+
+                    <ul>
+                        <li>Cinema Camera Operation</li>
+                        <li>Event &amp; Commercial Shooting</li>
+                        <li>Corporate &amp; Product Shoots</li>
+                    </ul>
+
+                    <label for="shootingPackage">Select Package</label>
+                    <select id="shootingPackage" class="package-select">
+                        <option value="">Choose a package</option>
+                    </select>
+
+                    <h3 id="shootingPrice">₹7,999</h3>
+
+                    <ul id="shootingFeatures" class="package-features"></ul>
+
+                    <div id="shootingError" class="alert alert-danger py-2 small d-none"></div>
+
+                    <button type="button" class="btn select-service-btn" id="shootingSelectBtn">
+                        BOOK SHOOTING
+                    </button>
+                </div>
+            </div>
+
+            <!-- SERVICE 03: SHOOTING + EDITING -->
+            <div class="col-lg-4">
+                <div class="service-card" id="combinedCard">
+                    <img src="assets/images/service-combined.jpg" alt="Full Production Crew" class="service-image">
+
+                    <span class="service-number">SERVICE 03</span>
+                    <h2>Shooting + Editing</h2>
+
+                    <p>
+                        Complete end-to-end production from shooting and cinematography
+                        to final 4K delivery.
+                    </p>
+
+                    <ul>
+                        <li>Pre-Production &amp; Shooting</li>
+                        <li>Lighting &amp; Audio Recording</li>
+                        <li>Editing, Grading &amp; Delivery</li>
+                    </ul>
+
+                    <label for="combinedPackage">Select Package</label>
+                    <select id="combinedPackage" class="package-select">
+                        <option value="">Choose a package</option>
+                    </select>
+
+                    <h3 id="combinedPrice">₹12,999</h3>
+
+                    <ul id="combinedFeatures" class="package-features"></ul>
+
+                    <div id="combinedError" class="alert alert-danger py-2 small d-none"></div>
+
+                    <button type="button" class="btn select-service-btn" id="combinedSelectBtn">
+                        BOOK FULL PRODUCTION
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            © 2026 ACE PRODUCTION Pvt. Ltd.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Api.js"></script>
+    <script src="AppAuth.js"></script>
+    <script src="AppServices.js"></script>
+    <script src="Appmain.JS"></script>
+
+</body>
+
+</html>

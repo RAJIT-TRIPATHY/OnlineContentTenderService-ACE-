@@ -1,0 +1,138 @@
+[
+{
+    "packageId": "EDT001",
+    "serviceId": "SRV001",
+    "serviceName": "Editing Only",
+    "packageType": "Basic",
+    "price": 2999,
+    "features": [
+      "Basic Video Editing",
+      "Background Music",
+      "Final Video Export"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "EDT002",
+    "serviceId": "SRV001",
+    "serviceName": "Editing Only",
+    "packageType": "Standard",
+    "price": 4999,
+    "features": [
+      "Advanced Video Editing",
+      "Color Correction",
+      "Background Music",
+      "Transitions and Effects",
+      "Final Video Export"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "EDT003",
+    "serviceId": "SRV001",
+    "serviceName": "Editing Only",
+    "packageType": "Premium",
+    "price": 6999,
+    "features": [
+      "Professional Video Editing",
+      "Advanced Color Grading",
+      "Motion Graphics",
+      "Sound Enhancement",
+      "Premium Effects",
+      "Final 4K Video Export"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "SHT001",
+    "serviceId": "SRV002",
+    "serviceName": "Shooting Only",
+    "packageType": "Basic",
+    "price": 7999,
+    "features": [
+      "Professional Camera Setup",
+      "Basic Lighting",
+      "On-location Shooting",
+      "Raw Footage Delivery"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "SHT002",
+    "serviceId": "SRV002",
+    "serviceName": "Shooting Only",
+    "packageType": "Standard",
+    "price": 11999,
+    "features": [
+      "Professional Camera Setup",
+      "Advanced Lighting",
+      "On-location Shooting",
+      "Multiple Camera Angles",
+      "High-quality Footage"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "SHT003",
+    "serviceId": "SRV002",
+    "serviceName": "Shooting Only",
+    "packageType": "Premium",
+    "price": 15999,
+    "features": [
+      "Cinema Camera Setup",
+      "Professional Lighting",
+      "Multiple Camera Angles",
+      "Professional Camera Crew",
+      "Advanced Shooting Setup",
+      "High-quality Raw Footage"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "COM001",
+    "serviceId": "SRV003",
+    "serviceName": "Shooting + Editing",
+    "packageType": "Basic",
+    "price": 12999,
+    "features": [
+      "Professional Video Shooting",
+      "Basic Video Editing",
+      "Background Music",
+      "Final Video Delivery"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "COM002",
+    "serviceId": "SRV003",
+    "serviceName": "Shooting + Editing",
+    "packageType": "Standard",
+    "price": 17999,
+    "features": [
+      "Professional Video Shooting",
+      "Advanced Video Editing",
+      "Color Correction",
+      "Sound Enhancement",
+      "Transitions and Effects",
+      "Final Video Delivery"
+    ],
+    "status": "Active"
+  },
+  {
+    "packageId": "COM003",
+    "serviceId": "SRV003",
+    "serviceName": "Shooting + Editing",
+    "packageType": "Premium",
+    "price": 24999,
+    "features": [
+      "Cinema-quality Video Shooting",
+      "Professional Camera Crew",
+      "Advanced Video Editing",
+      "Professional Color Grading",
+      "Motion Graphics",
+      "Sound Design",
+      "4K Final Video Delivery"
+    ],
+    "status": "Active"
+}
+]

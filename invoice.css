@@ -1,0 +1,158 @@
+
+/* ACE PRODUCTION - INVOICE */
+
+.invoice-section {
+    background: #080808;
+    min-height: 100vh;
+    padding: 55px 15px;
+}
+
+.invoice-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background: #fff;
+    color: #111;
+    border-radius: 5px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #222;
+}
+
+.invoice-brand h1 {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #080808;
+}
+
+.invoice-brand p {
+    color: #666;
+    font-size: 12px;
+}
+
+.invoice-title {
+    text-align: right;
+}
+
+.invoice-title h2 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.invoice-title p {
+    color: #666;
+    font-size: 12px;
+}
+
+.invoice-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.invoice-details h4 {
+    font-size: 12px;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.invoice-details p {
+    font-size: 14px;
+    color: #222;
+    margin: 5px 0;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+.invoice-table th {
+    background: #171717;
+    color: #fff;
+    padding: 13px;
+    text-align: left;
+    font-size: 12px;
+}
+
+.invoice-table td {
+    padding: 14px 13px;
+    border-bottom: 1px solid #ddd;
+    color: #222;
+    font-size: 13px;
+}
+
+.invoice-total {
+    max-width: 320px;
+    margin-left: auto;
+}
+
+.invoice-total p {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0;
+    border-bottom: 1px solid #ddd;
+    color: #444;
+}
+
+.invoice-total .grand-total {
+    font-size: 20px;
+    font-weight: 900;
+    color: #080808;
+}
+
+.invoice-footer {
+    text-align: center;
+    margin-top: 45px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #777;
+    font-size: 12px;
+}
+
+.invoice-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px auto;
+}
+
+@media print {
+    body {
+        background: #fff !important;
+    }
+
+    .invoice-section {
+        padding: 0;
+        background: #fff !important;
+    }
+
+    .invoice-container {
+        max-width: 100%;
+        padding: 15px;
+        box-shadow: none;
+    }
+
+    .invoice-actions,
+    .ace-navbar,
+    .ace-footer {
+        display: none !important;
+    }
+
+    .invoice-table th {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}

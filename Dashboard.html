@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="ACE PRODUCTION sales and booking dashboard">
+
+    <title>Sales Dashboard | ACE PRODUCTION</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="App.css">
+    <link rel="stylesheet" href="Dashboard.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <!-- DASHBOARD HEADER -->
+    <header class="navbar navbar-expand-lg navbar-dark ace-navbar sticky-top">
+        <div class="container-fluid px-lg-4">
+            <a href="Appindex.html" class="navbar-brand">
+                ACE <span>PRODUCTION</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item">
+                        <a href="Appindex.html" class="nav-link"><i class="bi bi-house"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="booking.html" class="nav-link">Book Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Contact.html" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-2" data-auth-user>
+                        <span class="user-pill">Hi, <strong data-auth-username>User</strong></span>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-outline-danger btn-sm" id="logoutBtn" type="button" data-logout>
+                            <i class="bi bi-box-arrow-right"></i> Logout
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- DASHBOARD MAIN -->
+    <main class="dashboard-container dashboard-section">
+        <div class="container-fluid px-lg-4">
+
+            <!-- DASHBOARD TITLE -->
+            <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+                <div>
+                    <p class="section-label">BUSINESS OVERVIEW</p>
+                    <h1 class="fw-bold text-white">Sales Dashboard</h1>
+                    <p class="text-secondary mb-0">
+                        Track bookings, payments and business performance.
+                    </p>
+                </div>
+
+                <!-- EXPORT & BOOKING ACTIONS -->
+                <div class="dashboard-actions mt-3 mt-md-0">
+                    <a href="Services.html" class="btn btn-outline-light">
+                        <i class="bi bi-plus-circle"></i> New Booking
+                    </a>
+
+                    <button class="report-button btn btn-outline-light" id="downloadCsvBtn" type="button">
+                        <i class="bi bi-filetype-csv"></i> Download CSV
+                    </button>
+
+                    <button class="report-button btn btn-light text-dark" id="downloadExcelBtn" type="button">
+                        <i class="bi bi-file-earmark-excel"></i> Download Excel
+                    </button>
+                </div>
+            </div>
+
+            <!-- OVERVIEW CARDS -->
+            <div class="row g-4 mb-4">
+                <div class="col-12 col-sm-6 col-xl-3">
+                    <div class="stat-card dashboard-stat">
+                        <p>Total Sales</p>
+                        <h3 id="totalSales">₹0</h3>
+                        <small class="text-secondary">Paid transactions</small>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-xl-3">
+                    <div class="stat-card dashboard-stat">
+                        <p>Total Bookings</p>
+                        <h3 id="totalBookings">0</h3>
+                        <small class="text-secondary">All project bookings</small>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-xl-3">
+                    <div class="stat-card dashboard-stat">
+                        <p>Paid Bookings</p>
+                        <h3 id="paidBookings">0</h3>
+                        <small class="text-secondary">Successful payments</small>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-xl-3">
+                    <div class="stat-card dashboard-stat">
+                        <p>Pending Payments</p>
+                        <h3 id="pendingPayments">0</h3>
+                        <small class="text-secondary">Awaiting payment</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHARTS ROW 1 -->
+            <div class="row g-4 mb-4">
+                <div class="col-12 col-lg-7">
+                    <div class="chart-card dashboard-panel">
+                        <h5 class="text-white mb-3">
+                            <i class="bi bi-graph-up"></i> Monthly Sales Trend
+                        </h5>
+                        <div class="chart-area chart-container">
+                            <canvas id="salesTrendChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-5">
+                    <div class="chart-card dashboard-panel">
+                        <h5 class="text-white mb-3">
+                            <i class="bi bi-pie-chart"></i> Service-wise Sales
+                        </h5>
+                        <div class="chart-area chart-container">
+                            <canvas id="serviceDistributionChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHARTS ROW 2 -->
+            <div class="row g-4 mb-4">
+                <div class="col-12 col-lg-7">
+                    <div class="chart-card dashboard-panel">
+                        <h5 class="text-white mb-3">
+                            <i class="bi bi-bar-chart"></i> Sales Comparison by Service
+                        </h5>
+                        <div class="chart-area chart-container">
+                            <canvas id="salesComparisonChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-5">
+                    <div class="chart-card dashboard-panel">
+                        <h5 class="text-white mb-3">
+                            <i class="bi bi-credit-card"></i> Payment Method Distribution
+                        </h5>
+                        <div class="chart-area chart-container">
+                            <canvas id="paymentMethodChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SALES RECORDS -->
+            <div class="table-card dashboard-panel mb-4">
+                <div class="d-flex justify-content-between align-items-center flex-wrap mb-3">
+                    <div>
+                        <h5 class="text-white mb-1">
+                            <i class="bi bi-receipt"></i> Recent Booking Records
+                        </h5>
+                        <p class="text-secondary small mb-0">
+                            Booking and payment details
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-responsive dashboard-table-wrapper">
+                    <table class="table table-hover align-middle dashboard-table">
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Date</th>
+                                <th>Customer</th>
+                                <th>Service &amp; Package</th>
+                                <th>Payment Method</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="salesTableBody">
+                            <tr>
+                                <td colspan="8" class="text-center text-secondary">
+                                    Loading records...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="ace-footer text-center py-3">
+        © <span id="currentYear"></span> ACE PRODUCTION Pvt. Ltd. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Api.js"></script>
+    <script src="AppAuth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="Chart.js"></script>
+</body>
+
+</html>

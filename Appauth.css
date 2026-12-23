@@ -1,0 +1,205 @@
+/* ==========================================
+   ACE PRODUCTION - AUTHENTICATION DESIGN
+========================================== */
+
+.auth-body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(5, 5, 5, 0.78), rgba(5, 5, 5, 0.90)),
+        url("assets/images/hero-camera.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 470px;
+}
+
+.brand-logo {
+    display: block;
+    text-align: center;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 5px;
+
+    margin-bottom: 30px;
+}
+
+.brand-logo:hover {
+    color: #c6d0e0;
+}
+
+.auth-card {
+    padding: 40px;
+
+    background: rgba(14, 14, 14, 0.92);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+}
+
+.auth-card .section-label {
+    color: #aebbd0;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.auth-card h1 {
+    color: #ffffff;
+
+    font-size: 36px;
+    font-weight: 800;
+
+    margin-bottom: 12px;
+}
+
+.auth-card p {
+    color: #aaaaaa;
+}
+
+.auth-card label {
+    display: inline-block;
+
+    color: #dddddd;
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+.auth-card .form-control {
+    min-height: 48px;
+
+    background: #181818;
+    color: #ffffff;
+
+    border: 1px solid #444444;
+    border-radius: 8px;
+
+    padding: 12px 14px;
+}
+
+.auth-card .form-control::placeholder {
+    color: #888888;
+}
+
+.auth-card .form-control:focus {
+    background: #202020;
+    color: #ffffff;
+
+    border-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08);
+}
+
+.auth-card input[type="checkbox"] {
+    accent-color: #ffffff;
+}
+
+.auth-card .btn {
+    min-height: 48px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.auth-card .btn:hover {
+    transform: translateY(-2px);
+}
+
+.auth-card a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    color: #c6d0e0;
+    text-decoration: underline;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #888888;
+
+    margin: 25px 0;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: "";
+
+    flex: 1;
+    height: 1px;
+
+    background: #444444;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-toggle-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: 1px solid #444;
+    color: #ccc;
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.password-toggle-btn:hover {
+    color: #fff;
+    border-color: #888;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    .auth-body {
+        padding: 25px 15px;
+    }
+
+    .auth-card {
+        padding: 28px 20px;
+    }
+
+    .auth-card h1 {
+        font-size: 29px;
+    }
+
+    .brand-logo {
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+}

@@ -1,0 +1,142 @@
+
+/* ACE PRODUCTION - PAYMENT */
+
+.payment-section {
+    min-height: 100vh;
+    padding: 65px 0;
+    background: rgba(8, 8, 8, 0.84);
+}
+
+.payment-container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.payment-card,
+.checkout-card {
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 30px;
+    height: 100%;
+}
+
+.payment-card h2,
+.checkout-card h2 {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    margin-bottom: 13px;
+    border: 1px solid #383838;
+    border-radius: 5px;
+    background: #101010;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.payment-option:hover {
+    border-color: #c0c0c0;
+    background: #1d1d1d;
+}
+
+.payment-option input {
+    accent-color: #c0c0c0;
+    width: 17px;
+    height: 17px;
+}
+
+.payment-option label {
+    color: #eee;
+    cursor: pointer;
+    flex: 1;
+    margin: 0;
+}
+
+.payment-option .payment-icon {
+    color: #c0c0c0;
+    font-size: 22px;
+}
+
+.payment-details {
+    background: #101010;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.payment-details label {
+    color: #ccc;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.payment-details .form-control {
+    background: #080808;
+    border: 1px solid #383838;
+    color: #fff;
+}
+
+.payment-summary {
+    padding: 22px;
+    background: #202020;
+    border-radius: 5px;
+}
+
+.payment-summary h4 {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.payment-summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #aaa;
+    padding: 10px 0;
+    border-bottom: 1px solid #383838;
+}
+
+.payment-summary strong {
+    color: #fff;
+}
+
+.payment-total {
+    font-size: 22px;
+    font-weight: 800;
+    color: #fff !important;
+}
+
+.payment-submit {
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    background: #fff;
+    color: #080808;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.payment-submit:hover {
+    background: transparent;
+    color: #fff;
+}
+
+.payment-security {
+    color: #999;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+}

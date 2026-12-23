@@ -1,0 +1,100 @@
+
+/* ACE PRODUCTION - BOOKING */
+
+.booking-form {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.booking-form label {
+    display: block;
+    color: #ddd;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.booking-form .form-control,
+.booking-form .form-select {
+    min-height: 48px;
+    background-color: #0d0d0d;
+    color: #fff;
+    border: 1px solid #393939;
+    border-radius: 4px;
+}
+
+.booking-form textarea.form-control {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.booking-form .form-control:focus,
+.booking-form .form-select:focus {
+    border-color: #c0c0c0;
+    box-shadow: 0 0 0 3px rgba(192,192,192,0.12);
+}
+
+.booking-form .form-select option {
+    background: #151515;
+    color: #fff;
+}
+
+.booking-form .btn {
+    min-width: 220px;
+    padding: 14px 25px;
+}
+
+.booking-form .price-box {
+    height: 100%;
+    min-height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #202020;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 18px;
+}
+
+.booking-form .price-box p {
+    color: #aaa;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.booking-form .price-box h3 {
+    color: #fff;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.booking-summary {
+    background: #191919;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.booking-summary h4 {
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.booking-summary p {
+    color: #aaa;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid #333;
+    padding: 10px 0;
+}
+
+.booking-summary strong {
+    color: #fff;
+}

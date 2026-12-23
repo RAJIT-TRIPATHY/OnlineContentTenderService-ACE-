@@ -1,0 +1,173 @@
+
+/* ACE PRODUCTION - RESPONSIVE DESIGN */
+
+/* TABLETS */
+@media (max-width: 991px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .dashboard-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-stat h2 {
+        font-size: 23px;
+    }
+
+    .invoice-container {
+        padding: 30px;
+    }
+}
+
+/* MOBILE DEVICES */
+@media (max-width: 767px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 15px;
+    }
+
+    .section-heading h1 {
+        font-size: 27px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .booking-form,
+    .contact-form,
+    .contact-info,
+    .payment-card,
+    .checkout-card {
+        padding: 22px;
+    }
+
+    .dashboard-heading h1 {
+        font-size: 25px;
+    }
+
+    .dashboard-panel {
+        padding: 18px;
+    }
+
+    .chart-container {
+        height: 250px;
+    }
+
+    .invoice-container {
+        padding: 22px 15px;
+    }
+
+    .invoice-header {
+        flex-direction: column;
+    }
+
+    .invoice-title {
+        text-align: left;
+    }
+
+    .invoice-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .invoice-table th,
+    .invoice-table td {
+        padding: 9px 7px;
+        font-size: 11px;
+    }
+
+    .invoice-actions {
+        flex-wrap: wrap;
+    }
+
+    .payment-option {
+        padding: 13px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .auth-container {
+        padding: 25px 18px;
+    }
+
+    .auth-heading h1 {
+        font-size: 23px;
+    }
+
+    .service-card {
+        padding: 24px 18px;
+    }
+
+    .service-price {
+        font-size: 25px;
+    }
+
+    .booking-form .btn {
+        width: 100%;
+    }
+
+    .dashboard-stat {
+        padding: 18px;
+    }
+
+    .dashboard-stat h2 {
+        font-size: 21px;
+    }
+
+    .dashboard-actions {
+        flex-direction: column;
+    }
+
+    .dashboard-actions .btn {
+        width: 100%;
+    }
+
+    .payment-submit {
+        padding: 13px;
+    }
+
+    .invoice-title h2 {
+        font-size: 23px;
+    }
+}
+
+/* ACCESSIBILITY AND LAYOUT SAFETY */
+img,
+canvas {
+    max-width: 100%;
+}
+
+button,
+.btn,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
